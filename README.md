@@ -54,7 +54,7 @@ Leader is `Space`. Mappings live in `init.lua` under the `vim.g.vscode` block (`
 | Keys | Action |
 | --- | --- |
 | `Space r r` | Save, compile with g++ (`-std=c++20 -O2 -Wall -DLOCAL`), and run the current file in the integrated terminal |
-| _add the rest of your mappings here_ | |
+| _extras_ | |
 
 ## Template
 
