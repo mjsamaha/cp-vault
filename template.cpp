@@ -6,8 +6,6 @@ using namespace std;
 using ll = long long;
 using ld = long double;
 
-constexpr int INF = 1e9;
-constexpr ll LINF = 4e18;
 
 void solve() {
 
